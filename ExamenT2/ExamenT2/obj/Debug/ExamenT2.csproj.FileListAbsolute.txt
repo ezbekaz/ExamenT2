@@ -1,0 +1,7 @@
+D:\ExamenT2\ExamenT2\ExamenT2\bin\Debug\ExamenT2.exe.config
+D:\ExamenT2\ExamenT2\ExamenT2\bin\Debug\ExamenT2.exe
+D:\ExamenT2\ExamenT2\ExamenT2\bin\Debug\ExamenT2.pdb
+D:\ExamenT2\ExamenT2\ExamenT2\obj\Debug\ExamenT2.csproj.AssemblyReference.cache
+D:\ExamenT2\ExamenT2\ExamenT2\obj\Debug\ExamenT2.csproj.CoreCompileInputs.cache
+D:\ExamenT2\ExamenT2\ExamenT2\obj\Debug\ExamenT2.exe
+D:\ExamenT2\ExamenT2\ExamenT2\obj\Debug\ExamenT2.pdb
